@@ -330,6 +330,7 @@ See [Helpful Tools & Utilities](#helpful-tools-&-utilities) section for tools to
 - <img src="https://cdn.simpleicons.org/unity/899499" height="14"/> [Unity Engine](https://github.com/IvanMurzak/Unity-MCP)<sup><sup>1</sup></sup> - Tools for Unity Editor and for a game made with Unity
 - <img src="https://cdn.simpleicons.org/unity/899499" height="14"/> [UnityEngine](https://github.com/CoderGamester/mcp-unity)<sup><sup>2</sup></sup> - Unity3d Game Engine integration for game development
 - <img src="https://cdn.simpleicons.org/unity/899499" height="14"/> [Unity Engine](https://github.com/codemaestroai/advanced-unity-mcp)<sup><sup>3</sup></sup> - Advanced Unity MCP from Code Maestro. Build, debug, profile, and manage assets, scenes, and scripts with natural language via MCP.
+- [portico-check](https://github.com/riverbii/portico-check) - Zero-dependency local Windows `.exe`/`.dll`/`.com`/`.zip` compatibility inspector for Apple Silicon Macs and Wine (PE32/PE64 headers, DLL imports, DirectX/OpenGL APIs, Wine 11 WoW64 & CJK font risks).
 
 <br />
 
@@ -476,6 +477,7 @@ See [Helpful Tools & Utilities](#helpful-tools-&-utilities) section for tools to
 > Art and literature services.
 
 - <img src="https://openlibrary.org/static/images/openlibrary-logo-tighter.svg" height="14"/> [MCP Open Library](https://github.com/8enSmith/mcp-open-library) - A Model Context Protocol (MCP) server for the Internet Archive's Open Library API that enables AI assistants to search for book and author information.
+- [dayan-mcp](https://github.com/riverbii/dayan-mcp) - Zero-dependency Traditional East Asian calendar, Chinese lunar/GanZhi almanac, 28-mansion daily star, and 27-mansion Sukuyo astrology compatibility MCP server (EN/ZH/JA/KO).
 
 <br />
 
